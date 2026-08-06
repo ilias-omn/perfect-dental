@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Perfect Dental — Dr Smouni Fadwa, chirurgien-dentiste à Mohammedia</title>
+    <meta name="description" content="Cabinet dentaire Perfect Dental à Mohammedia, Dr Smouni Fadwa, chirurgien-dentiste : soins, orthodontie, prothèse dentaire, esthétique et implantologie. 464, Bd Al Riad — 05 23 28 59 97." />
+    <meta name="theme-color" content="#0369A1" />
+    <link rel="canonical" href="https://www.perfectdental.example/" />
+
+    <!-- Partage sur les réseaux sociaux -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_MA" />
+    <meta property="og:title" content="Perfect Dental — Dr Smouni Fadwa, chirurgien-dentiste à Mohammedia" />
+    <meta property="og:description" content="Soins, orthodontie, prothèse dentaire, esthétique et implantologie. 464, Bd Al Riad — Lot Al Wahda, 1er étage, 20800 Mohammedia." />
+    <meta property="og:url" content="https://www.perfectdental.example/" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&h=630&q=70" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Favicon provisoire : un simple « P » bleu, neutre, en attendant le vrai logo. -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%233E6FA8'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial,sans-serif' font-size='21' font-weight='bold' fill='%23fff' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Données structurées : uniquement des informations figurant sur la carte de visite.
+         Volontairement ABSENTS tant qu'ils ne sont pas confirmés par le cabinet :
+         priceRange, aggregateRating, review.
+         Ajouter de fausses valeurs ici les ferait remonter directement dans Google.
+         Les horaires ci-dessous reprennent la fiche Google du cabinet ; le
+         dimanche fermé s'écrit 00:00–00:00, la convention de schema.org. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Dentist",
+      "name": "Perfect Dental",
+      "url": "https://www.perfectdental.example/",
+      "inLanguage": "fr",
+      "telephone": "+212523285997",
+      "email": "perfectdental21@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "464, Bd Al Riad, Lot Al Wahda, 1er étage",
+        "addressLocality": "Mohammedia",
+        "postalCode": "20800",
+        "addressCountry": "MA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 33.6803848,
+        "longitude": -7.3847301
+      },
+      "hasMap": "https://www.google.com/maps/place/Dr+Smouni+Fadwa/@33.6803869,-7.3846749,17z/data=!4m6!3m5!1s0xda7b790c420dd8f:0xc9e7cb317b3815ed!8m2!3d33.6803869!4d-7.3846749!16s%2Fg%2F11r_k7g1rn",
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday",    "opens": "13:00", "closes": "17:30" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday",   "opens": "09:30", "closes": "17:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "13:00", "closes": "19:30" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday",  "opens": "09:30", "closes": "17:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday",    "opens": "09:30", "closes": "17:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday",  "opens": "09:30", "closes": "15:30" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday",    "opens": "00:00", "closes": "00:00" }
+      ],
+      "employee": {
+        "@type": "Person",
+        "name": "Dr Smouni Fadwa",
+        "jobTitle": "Chirurgien-dentiste"
+      },
+      "availableService": [
+        { "@type": "MedicalProcedure", "name": "Soins dentaires" },
+        { "@type": "MedicalProcedure", "name": "Orthodontie" },
+        { "@type": "MedicalProcedure", "name": "Prothèse dentaire" },
+        { "@type": "MedicalProcedure", "name": "Esthétique dentaire" },
+        { "@type": "MedicalProcedure", "name": "Implantologie" }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+
+    <!-- Animation d'ouverture. Cachée par défaut : elle n'apparaît que si
+         JavaScript est actif (classe .js sur <html>), sinon un visiteur sans JS
+         resterait bloqué derrière un voile qui ne se leverait jamais. -->
+    <div class="intro" id="intro" aria-hidden="true">
+        <div class="intro-logo">
+            <div class="intro-logo-inner">
+                <img src="logo.png" alt="" width="480" height="319" />
+                <img src="logo.png" alt="" width="480" height="319" />
+                <span class="intro-edge"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Barre de progression de lecture : se remplit au fil du défilement. -->
+    <div class="progression" aria-hidden="true"><i id="progression"></i></div>
+
+    <!-- Bibliothèque d'icônes -->
+    <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <!-- Pas de symbole de marque ici, volontairement.
+             Une reproduction dessinée « à peu près » du logo de la carte donnait
+             un résultat qui ne ressemblait pas à l'original : mieux vaut le seul
+             nom, propre, en attendant le vrai fichier.
+             Pour l'ajouter : voir README, section « Logo » (une ligne à changer). -->
+        <g id="i-tooth" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5c-1-1.1-2.3-1.6-3.6-1.6C5.9 3.9 4 6 4 9c0 2 .5 3.4 1 5.4.4 1.7.6 3.5.8 4.8.2 1.1 1.7 1.3 2.1.3.5-1.3.8-3.5 1.6-4.6.3-.4 1.2-.4 1.5 0 .8 1.1 1.1 3.3 1.6 4.6.4 1 1.9.8 2.1-.3.2-1.3.4-3.1.8-4.8.5-2 1-3.4 1-5.4 0-3-1.9-5.1-4.4-5.1-1.3 0-2.6.5-3.6 1.6Z"/></g>
+        <g id="i-shield" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1Z"/><path d="m9 12 2 2 4-4"/></g>
+        <g id="i-sparkles" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9.9 15.5A2 2 0 0 0 8.5 14.1l-6.1-1.6a.5.5 0 0 1 0-1L8.5 9.9A2 2 0 0 0 9.9 8.5l1.6-6.1a.5.5 0 0 1 1 0l1.5 6.1a2 2 0 0 0 1.5 1.4l6.1 1.6a.5.5 0 0 1 0 1l-6.1 1.5a2 2 0 0 0-1.5 1.5l-1.5 6.1a.5.5 0 0 1-1 0Z"/><path d="M20 3v4M22 5h-4M4 17v2M5 18H3"/></g>
+        <g id="i-pulse" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-2.5a2 2 0 0 0-1.9 1.5l-2.4 8.3a.25.25 0 0 1-.5 0L9.2 2.2a.25.25 0 0 0-.5 0l-2.3 8.3A2 2 0 0 1 4.5 12H2"/></g>
+        <g id="i-smile" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></g>
+        <g id="i-implant" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l-1 4h-4Z"/><path d="M9.5 7h5l-.4 3h-4.2Z"/><path d="M12 10v11"/><path d="M10 13h4M10 16h4"/></g>
+        <g id="i-phone" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13.8 10.2a11 11 0 0 0 4.6 4.6l1.6-1.6a1.5 1.5 0 0 1 1.6-.3c1 .4 2.2.6 3.4.6"/><path d="M22 16.9v2.6a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 3.7 2 2 0 0 1 4.1 1.5h2.6a2 2 0 0 1 2 1.7c.1 1 .3 1.9.6 2.8a2 2 0 0 1-.5 2.1L7.7 9.2"/></g>
+        <g id="i-mobile" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></g>
+        <g id="i-pin" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g>
+        <g id="i-clock" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g>
+        <g id="i-mail" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></g>
+        <g id="i-stairs" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h4v-4h4v-4h4V9h4V5h3"/></g>
+        <g id="i-calendar" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/><path d="m9 16 2 2 4-4"/></g>
+        <g id="i-users" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></g>
+        <g id="i-star" fill="currentColor" stroke="none"><path d="m12 2.6 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.1l6.1-.9Z"/></g>
+        <g id="i-quote" fill="currentColor" stroke="none"><path d="M9.5 5C6.5 6.6 5 9.2 5 12.9V19h6.2v-6.2H8.4c0-2.4.9-4 2.7-5Zm9 0c-3 1.6-4.5 4.2-4.5 7.9V19H20v-6.2h-2.8c0-2.4.9-4 2.7-5Z"/></g>
+        <g id="i-check" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></g>
+        <g id="i-chevron" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></g>
+        <g id="i-menu" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></g>
+        <g id="i-close" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></g>
+      </defs>
+    </svg>
+
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a class="brand" href="#top" aria-label="Perfect Dental — accueil">
+                <span class="brand-mark">
+                    <img src="logo.png" alt="Perfect Dental" width="480" height="319" />
+                </span>
+            </a>
+
+            <nav class="nav-wrap" id="primaryNav" aria-label="Navigation principale">
+                <ul class="nav">
+                    <li><a href="#services">Soins</a></li>
+                    <li><a href="#about">Le cabinet</a></li>
+                    <li><a href="#avis">Avis</a></li><li><a href="#faq">Infos pratiques</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Le numéro est masqué sous 1024 px : le libellé doit y survivre -->
+                <a class="header-phone" href="tel:+212523285997" aria-label="Appeler le cabinet au 05 23 28 59 97">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg>
+                    <span>05 23 28 59 97</span>
+                </a>
+                <a class="btn btn-primary btn-sm" href="contact.html">Rendez-vous</a>
+                <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Ouvrir le menu">
+                    <svg class="icon-open" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-menu"/></svg>
+                    <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero" id="top">
+            <div class="container hero-grid">
+                <div class="hero-copy reveal">
+                    <h1>Perfect Dental, le cabinet du D<sup>r</sup> Smouni Fadwa</h1>
+                    <p class="lede">Soins, orthodontie, prothèse dentaire, esthétique et implantologie — au 464, Bd Al&nbsp;Riad, Lot Al Wahda, 1<sup>er</sup>&nbsp;étage.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-cta" href="contact.html">Prendre rendez-vous</a>
+                        <a class="btn btn-ghost" href="tel:+212523285997">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg>
+                            05 23 28 59 97
+                        </a>
+                    </div>
+                    <ul class="hero-points">
+                        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg> Soins &amp; orthodontie</li>
+                        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg> Prothèse &amp; esthétique</li>
+                        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg> Implantologie</li>
+                    </ul>
+                </div>
+
+                <div class="hero-media reveal" data-delay="1">
+                    <!-- PHOTO D'ILLUSTRATION (Unsplash). À remplacer par une photo du cabinet. -->
+                    <figure class="hero-figure">
+                        <!-- Photo réelle de la salle de soins du cabinet. -->
+                        <img
+                            src="salle1-1000.jpg"
+                            srcset="salle1-600.jpg 600w, salle1-1000.jpg 1000w, salle1-1500.jpg 1500w"
+                            sizes="(max-width: 900px) 92vw, 520px"
+                            width="1000" height="750"
+                            fetchpriority="high" decoding="async"
+                            alt="La salle de soins du cabinet : fauteuil dentaire vert, équipement de radiologie et mobilier blanc, dans une pièce claire" />
+                    </figure>
+                    <div class="floating-card">
+                        <span class="fc-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg></span>
+                        <div>
+                            <strong>464, Bd Al Riad</strong>
+                            <span>Lot Al Wahda, 1<sup>er</sup> étage — Mohammedia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section services">
+            <div class="container">
+                <header class="section-head reveal">
+                    <p class="eyebrow">Nos soins</p>
+                    <h2>Les spécialités du cabinet</h2>
+                    <p class="section-sub">Les cinq domaines pris en charge à Perfect Dental, du soin courant à la réhabilitation complète.</p>
+                </header>
+
+                <!-- Photos d'illustration (Unsplash) : à remplacer par des clichés du cabinet. -->
+                <div class="cards">
+                    <article class="card reveal">
+                        <img class="card-media" loading="lazy" decoding="async" width="760" height="560"
+                             src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=760&h=560&q=70"
+                             srcset="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=440&h=324&q=70 440w, https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=760&h=560&q=70 760w"
+                             sizes="(max-width: 600px) 46vw, (max-width: 900px) 44vw, 360px"
+                             alt="Examen des dents à l'aide d'un miroir et d'une sonde dentaires" />
+                        <div class="card-body">
+                            <h3>Soins</h3>
+                            <p>Consultations, détartrage, traitement des caries et soins de racine pour préserver vos dents naturelles.</p>
+                        </div>
+                    </article>
+
+                    <article class="card reveal" data-delay="1">
+                        <img class="card-media" loading="lazy" decoding="async" width="760" height="560"
+                             src="https://images.unsplash.com/photo-1598256989809-394fa4f6cd26?auto=format&fit=crop&w=760&h=560&q=70"
+                             srcset="https://images.unsplash.com/photo-1598256989809-394fa4f6cd26?auto=format&fit=crop&w=440&h=324&q=70 440w, https://images.unsplash.com/photo-1598256989809-394fa4f6cd26?auto=format&fit=crop&w=760&h=560&q=70 760w"
+                             sizes="(max-width: 600px) 46vw, (max-width: 900px) 44vw, 360px"
+                             alt="Contrôle d'un appareil orthodontique multi-attaches sur les dents d'un adolescent" />
+                        <div class="card-body">
+                            <h3>Orthodontie</h3>
+                            <p>Correction de l'alignement des dents et de l'articulé, pour les enfants comme pour les adultes.</p>
+                        </div>
+                    </article>
+
+                    <article class="card reveal" data-delay="2">
+                        <img class="card-media" loading="lazy" decoding="async" width="760" height="560"
+                             src="https://images.unsplash.com/photo-1562330743-fbc6ef07ca78?auto=format&fit=crop&w=760&h=560&q=70"
+                             srcset="https://images.unsplash.com/photo-1562330743-fbc6ef07ca78?auto=format&fit=crop&w=440&h=324&q=70 440w, https://images.unsplash.com/photo-1562330743-fbc6ef07ca78?auto=format&fit=crop&w=760&h=560&q=70 760w"
+                             sizes="(max-width: 600px) 46vw, (max-width: 900px) 44vw, 360px"
+                             alt="Modèle de prothèse dentaire complète posé sur un articulateur" />
+                        <div class="card-body">
+                            <h3>Prothèse dentaire</h3>
+                            <p>Couronnes, bridges, prothèses fixes ou amovibles réalisées sur mesure pour retrouver une mastication confortable.</p>
+                        </div>
+                    </article>
+
+                    <article class="card reveal">
+                        <img class="card-media" loading="lazy" decoding="async" width="760" height="560"
+                             src="https://images.unsplash.com/photo-1677026010083-78ec7f1b84ed?auto=format&fit=crop&w=760&h=560&q=70"
+                             srcset="https://images.unsplash.com/photo-1677026010083-78ec7f1b84ed?auto=format&fit=crop&w=440&h=324&q=70 440w, https://images.unsplash.com/photo-1677026010083-78ec7f1b84ed?auto=format&fit=crop&w=760&h=560&q=70 760w"
+                             sizes="(max-width: 600px) 46vw, (max-width: 900px) 44vw, 360px"
+                             alt="Sourire de profil laissant apparaître des dents blanches et alignées" />
+                        <div class="card-body">
+                            <h3>Esthétique</h3>
+                            <p>Blanchiment, facettes et restaurations esthétiques pour harmoniser la forme et la teinte de vos dents.</p>
+                        </div>
+                    </article>
+
+                    <article class="card reveal" data-delay="1">
+                        <img class="card-media" loading="lazy" decoding="async" width="760" height="560"
+                             src="https://images.unsplash.com/photo-1771442873035-474765b40ac6?auto=format&fit=crop&w=760&h=560&q=70"
+                             srcset="https://images.unsplash.com/photo-1771442873035-474765b40ac6?auto=format&fit=crop&w=440&h=324&q=70 440w, https://images.unsplash.com/photo-1771442873035-474765b40ac6?auto=format&fit=crop&w=760&h=560&q=70 760w"
+                             sizes="(max-width: 600px) 46vw, (max-width: 900px) 44vw, 360px"
+                             alt="Main gantée tenant un implant dentaire surmonté de sa couronne" />
+                        <div class="card-body">
+                            <h3>Implantologie</h3>
+                            <p>Remplacement des dents absentes par implants, puis restauration de la couronne pour un résultat naturel.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about">
+            <div class="container about-grid">
+                <div class="about-media reveal">
+                    <!-- PHOTO D'ILLUSTRATION (Unsplash), pas le cabinet.
+                         À remplacer dès qu'une photo du cabinet est disponible —
+                         idéalement un portrait du Dr Smouni Fadwa. -->
+                    <img
+                        src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=70"
+                        srcset="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=600&q=70 600w, https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1000&q=70 1000w"
+                        sizes="(max-width: 900px) 92vw, 480px"
+                        width="800" height="640" loading="lazy" decoding="async"
+                        alt="Un praticien assis à côté d'une patiente, désignant une radiographie affichée à l'écran" />
+                </div>
+
+                <div class="about-copy reveal" data-delay="1">
+                    <p class="eyebrow">Le cabinet</p>
+                    <h2>Un cabinet, une praticienne</h2>
+                    <p>Perfect Dental est le cabinet du D<sup>r</sup> Smouni Fadwa, chirurgien-dentiste à Mohammedia. Les cinq spécialités du cabinet — soins, orthodontie, prothèse, esthétique et implantologie — sont prises en charge sur place, du premier examen jusqu'à la fin du traitement.</p>
+
+                    <!-- ===================================================================
+                         À COMPLÉTER PAR LE CABINET
+                         Le paragraphe ci-dessous est le seul endroit du site où il reste
+                         du texte à écrire. Suggestions de contenu : parcours et diplômes
+                         du Dr Smouni Fadwa, année d'ouverture, équipements, langues
+                         parlées (français / arabe / darija), approche avec les enfants.
+                         N'écrivez que ce qui est vérifiable.
+                         =================================================================== -->
+
+                    <ul class="about-list">
+                        <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span> Soins, orthodontie, prothèse, esthétique et implantologie</li>
+                        <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span> Cabinet situé au 464, Bd Al Riad — Lot Al Wahda</li>
+                        <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span> Consultations sur rendez-vous</li>
+                    </ul>
+
+                    <a class="btn btn-primary" href="contact.html">Nous contacter</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Avis repris de la fiche Google « Dr Smouni Fadwa », transcrits
+             verbatim. Les deux marqués d'un … sont des extraits : le texte complet
+             est sur Google. Pour en ajouter un : recopier un bloc <li class="avis-item">,
+             le carrousel s'adapte tout seul au nombre d'avis. -->
+        <section id="avis" class="section avis">
+            <div class="container">
+                <header class="section-head reveal">
+                    <p class="eyebrow">Avis</p>
+                    <h2>Ce que disent les patients</h2>
+                    <p class="section-sub">Avis publiés sur la fiche Google du cabinet.</p>
+                </header>
+
+                <div class="carrousel reveal" data-delay="1">
+                    <button class="carrousel-nav prev" type="button" aria-label="Avis précédent" aria-controls="avisPiste">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"/></svg>
+                    </button>
+
+                    <div class="carrousel-fenetre">
+                        <ul class="carrousel-piste" id="avisPiste">
+                            <li class="avis-item">
+                                <figure class="avis-carte">
+                                    <svg class="avis-guillemet" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quote"/></svg>
+                                    <blockquote><p>Je recommande vivement dr FADWA l'accueil est toujours chaleureux cabinet très propre et son staff est humain et professionnel j'ai testé le tout chez elle détartrage prothèse et extraction vraiment elle est top&nbsp;! …</p></blockquote>
+                                    <div class="avis-etoiles" role="img" aria-label="Note de 5 sur 5"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></div>
+                                    <figcaption>Ayoub Barmaky</figcaption>
+                                </figure>
+                            </li>
+                            <li class="avis-item">
+                                <figure class="avis-carte">
+                                    <svg class="avis-guillemet" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quote"/></svg>
+                                    <blockquote><p>Meilleur dentiste, compétente et toujours à l'écoute du patient, cabinet élégant et bien équipé, avec un espace de jeu dans la salle d'attente qui fait le bien pour les enfants.</p></blockquote>
+                                    <div class="avis-etoiles" role="img" aria-label="Note de 5 sur 5"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></div>
+                                    <figcaption>Mahdaoui zahra</figcaption>
+                                </figure>
+                            </li>
+                            <li class="avis-item">
+                                <figure class="avis-carte">
+                                    <svg class="avis-guillemet" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quote"/></svg>
+                                    <blockquote><p>Très compétente et je recommande. Un grand merci à ce médecine qui prend le temps d'écouter ses patients et de les soigner …</p></blockquote>
+                                    <div class="avis-etoiles" role="img" aria-label="Note de 5 sur 5"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></div>
+                                    <figcaption>meryem ennimou</figcaption>
+                                </figure>
+                            </li>
+                            <li class="avis-item">
+                                <figure class="avis-carte">
+                                    <svg class="avis-guillemet" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quote"/></svg>
+                                    <blockquote><p>Très compétente et sait comment se comporter avec les enfants. Je recommande.</p></blockquote>
+                                    <div class="avis-etoiles" role="img" aria-label="Note de 5 sur 5"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></div>
+                                    <figcaption>el mehdi el guebbah</figcaption>
+                                </figure>
+                            </li>
+                            <li class="avis-item">
+                                <figure class="avis-carte">
+                                    <svg class="avis-guillemet" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quote"/></svg>
+                                    <blockquote><p>Docteur très gentille et compétente je la recommande vivement.</p></blockquote>
+                                    <div class="avis-etoiles" role="img" aria-label="Note de 5 sur 5"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></div>
+                                    <figcaption>Madiha Rouinab</figcaption>
+                                </figure>
+                            </li>
+                            <li class="avis-item avis-rtl">
+                                <figure class="avis-carte">
+                                    <svg class="avis-guillemet" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quote"/></svg>
+                                    <blockquote lang="ar" dir="rtl"><p>طبيبة في المستوى بالاضافة الى حسن المعاملة هي وباقي المساعدات</p></blockquote>
+                                    <div class="avis-etoiles" role="img" aria-label="Note de 5 sur 5"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></div>
+                                    <figcaption>zinab el faridi</figcaption>
+                                </figure>
+                            </li>
+                            <li class="avis-item">
+                                <figure class="avis-carte">
+                                    <svg class="avis-guillemet" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quote"/></svg>
+                                    <blockquote><p>Je suis satisfait et je recommande.</p></blockquote>
+                                    <div class="avis-etoiles" role="img" aria-label="Note de 5 sur 5"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></div>
+                                    <figcaption>Mouad SALAMI</figcaption>
+                                </figure>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button class="carrousel-nav next" type="button" aria-label="Avis suivant" aria-controls="avisPiste">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"/></svg>
+                    </button>
+
+                    <div class="carrousel-points" id="avisPoints" role="tablist" aria-label="Choisir un avis"></div>
+                </div>
+
+                <p class="avis-source reveal" data-delay="2">
+                    <a href="https://www.google.com/maps/place/Dr+Smouni+Fadwa/@33.6803869,-7.3846749,17z/data=!4m6!3m5!1s0xda7b790c420dd8f:0xc9e7cb317b3815ed!8m2!3d33.6803869!4d-7.3846749!16s%2Fg%2F11r_k7g1rn" target="_blank" rel="noopener">Lire tous les avis sur Google<span aria-hidden="true"> ↗</span></a>
+                </p>
+            </div>
+        </section>
+
+        <section id="faq" class="section faq">
+            <div class="container faq-grid">
+                <header class="section-head faq-head reveal">
+                    <p class="eyebrow">Infos pratiques</p>
+                    <h2>Questions fréquentes</h2>
+                    <p class="section-sub">Une question sur un traitement ou un rendez-vous&nbsp;? Le plus simple reste de nous appeler.</p>
+                    <a class="btn btn-ghost" href="tel:+212523285997">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg>
+                        05 23 28 59 97
+                    </a>
+                </header>
+
+                <!-- ===================================================================
+                     Réponses volontairement générales : elles n'engagent le cabinet sur
+                     aucun horaire, tarif, délai ni prise en charge, faute d'information
+                     confirmée. Remplacez-les par les réponses réelles, puis ajoutez le
+                     balisage FAQPage (voir README) — pas avant.
+                     =================================================================== -->
+                <div class="faq-list reveal" data-delay="1">
+                    <details class="faq-item" name="faq" open>
+                        <summary>Comment prendre rendez-vous&nbsp;?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                        <div class="faq-body"><p>Par téléphone au 05 23 28 59 97, par mobile au 07 01 29 36 64, ou en remplissant le <a href="contact.html">formulaire de contact</a>. Nous vous rappelons pour convenir d'un créneau.</p></div>
+                    </details>
+                    <details class="faq-item" name="faq">
+                        <summary>Où se trouve le cabinet&nbsp;?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                        <div class="faq-body"><p>Au 464, Bd Al Riad, Lot Al Wahda, 1<sup>er</sup> étage, à Mohammedia. Le plan et les repères du quartier sont sur la <a href="contact.html">page contact</a>.</p></div>
+                    </details>
+                    <details class="faq-item" name="faq">
+                        <summary>Quels traitements sont proposés&nbsp;?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                        <div class="faq-body"><p>Soins dentaires, orthodontie, prothèse dentaire, esthétique et implantologie. Si votre situation nécessite un avis complémentaire, le D<sup>r</sup> Smouni Fadwa vous l'indiquera lors de la consultation.</p></div>
+                    </details>
+                    <details class="faq-item" name="faq">
+                        <summary>Que se passe-t-il lors de la première consultation&nbsp;?<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+                        <div class="faq-body"><p>Un examen complet permet d'établir un bilan et de vous proposer un plan de traitement, expliqué avant toute intervention. Pensez à apporter vos radiographies et documents médicaux récents si vous en avez.</p></div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div class="container cta-inner">
+                <div class="cta-copy">
+                    <h2>Prendre rendez-vous à Perfect Dental</h2>
+                    <p>Appelez le cabinet ou envoyez votre demande en ligne&nbsp;: nous revenons vers vous pour fixer un créneau.</p>
+                </div>
+                <div class="cta-actions">
+                    <a class="btn btn-cta" href="contact.html">Formulaire de contact</a>
+                    <a class="btn btn-ghost btn-on-dark" href="tel:+212523285997">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg>
+                        05 23 28 59 97
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="#top">
+                    <span class="brand-mark"><img src="logo.png" alt="Perfect Dental" width="480" height="319" /></span>
+                    </a>
+                <p>Cabinet dentaire du D<sup>r</sup> Smouni Fadwa, chirurgien-dentiste à Mohammedia.</p>
+            </div>
+            <nav aria-label="Pied de page">
+                <h4>Le cabinet</h4>
+                <ul><li><a href="#services">Soins</a></li><li><a href="#about">Le cabinet</a></li><li><a href="#avis">Avis</a></li><li><a href="#faq">Infos pratiques</a></li><li><a href="contact.html">Contact</a></li></ul>
+            </nav>
+            <div>
+                <h4>Nous trouver</h4>
+                <ul>
+                    <li><a href="https://www.google.com/maps/place/Dr+Smouni+Fadwa/@33.6803869,-7.3846749,17z/data=!4m6!3m5!1s0xda7b790c420dd8f:0xc9e7cb317b3815ed!8m2!3d33.6803869!4d-7.3846749!16s%2Fg%2F11r_k7g1rn" target="_blank" rel="noopener">464, Bd Al Riad — Lot Al Wahda<br />1<sup>er</sup> étage, 20800 Mohammedia</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Nous joindre</h4>
+                <ul>
+                    <li><a href="tel:+212523285997">Tél. 05 23 28 59 97</a></li>
+                    <li><a href="tel:+212701293664">GSM 07 01 29 36 64</a></li>
+                    <li><a href="mailto:perfectdental21@gmail.com">perfectdental21@gmail.com</a></li>
+                    <li>Lun 13h–17h30 · Mar, Jeu, Ven 9h30–17h · Mer 13h–19h30 · Sam 9h30–15h30 · Dim fermé</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span id="year"></span> Perfect Dental — D<sup>r</sup> Smouni Fadwa. Tous droits réservés.</p>
+            <p><a href="#privacy">Confidentialité</a> <span aria-hidden="true">·</span> <a href="#terms">Mentions légales</a></p>
+        </div>
+    </footer>
+
+    <div class="mobile-bar" aria-label="Contact rapide">
+        <a class="btn btn-ghost" href="tel:+212523285997"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg> Appeler</a>
+        <a class="btn btn-cta" href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-calendar"/></svg> Rendez-vous</a>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
